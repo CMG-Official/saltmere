@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saltmere</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="description" content="A third-person open world by night: a wet harbour city, its people, and six kilometres of country around it.">
+<meta name="claude:search" content="Saltmere, a third-person open-world survival game with photoreal night lighting, built in Blender and three.js">
+<link rel="stylesheet" href="./css/game.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="The game world"></canvas>
+<div id="fade"></div>
+<div id="hud" hidden>
+  <div id="place"></div>
+  <div id="mark" hidden><i></i><span></span></div>
+  <div id="stat"><div id="line"><b id="time"></b><span id="sky"></span><span id="cash"></span></div><div id="bars"></div></div>
+  <div id="task" hidden></div>
+  <div id="hint" hidden></div>
+  <div id="say" role="status"></div>
+</div>
+<div id="touch" hidden><div id="stick"><i></i></div><button data-t="use">Use</button><button data-t="jump">Jump</button><button data-t="run">Run</button><button data-t="bag">Bag</button></div>
+<section id="card" hidden aria-modal="true" role="dialog"></section>
+<main id="title">
+  <div class="in">
+    <h1>Saltmere</h1>
+    <p id="intro">You have a backpack, $60 and nowhere to sleep. The city is up all night.</p>
+    <div id="load"><i></i></div>
+    <div id="start" hidden><button id="go">Play</button><button id="again" class="quiet" hidden>Start over</button><label>Picture <select id="q"><option value="auto">Automatic</option><option value="low">Fast</option><option value="medium">Balanced</option><option value="high">Best</option></select></label></div>
+    <p class="keys" id="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move <kbd>Shift</kbd> run <kbd>Space</kbd> jump, climb <kbd>E</kbd> use, drive <kbd>V</kbd> first person <kbd>Tab</kbd> bag, map, building <kbd>H</kbd> hide everything <kbd>P</kbd> free camera</p>
+  </div>
+</main>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

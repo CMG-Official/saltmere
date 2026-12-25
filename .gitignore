@@ -1,0 +1,6 @@
+assets/
+build/
+renders/
+__pycache__/
+*.log
+node_modules/
