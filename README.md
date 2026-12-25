@@ -1,23 +1,60 @@
-# Saltmere
+<h1 align="center">
+  <img src="docs/poster.jpg" width="100%" alt="Saltmere · An open-world harbour city">
+</h1>
 
-A made-up harbour city and six kilometres of country around it. One plan of the world is used three ways: rendered in Blender Cycles, played in a browser, and exported for Unreal.
+<p align="center">
+  <img alt="Three.js WebGL2" height="20" src="https://img.shields.io/badge/Three.js-WebGL2-267494?logo=threedotjs&logoColor=white">
+  <img alt="Blender world pipeline" height="20" src="https://img.shields.io/badge/Blender-world%20pipeline-e87d0d?logo=blender&logoColor=white">
+  <img alt="JavaScript no build step" height="20" src="https://img.shields.io/badge/JavaScript-no%20build%20step-c99700?logo=javascript&logoColor=white">
+</p>
 
-## Play it
+**Saltmere is a made-up harbour city with six kilometres of country around it, playable in your browser.** Walk its wet streets at night, take a car out to the farms, earn money, and buy a place of your own. The same world plan is also rendered in Blender and exported for Unreal.
 
-    cd game && python3 -m http.server 8000      then open http://localhost:8000
+## Quick start
 
-Needs WebGL 2 and an internet connection (three.js 0.180 comes from jsdelivr). **Picture** on the title screen: Fast, Balanced, Best. Automatic changes the resolution to hold the frame rate.
+### With an AI coding agent
+
+Paste this into Claude Code, Codex or another agent.
+
+```text
+Clone https://github.com/CMG-Official/saltmere, serve it locally and open the game in a desktop browser.
+```
+
+### By hand
+
+You need Git, Python 3, a browser with WebGL 2 and an internet connection.
+
+```sh
+git clone https://github.com/CMG-Official/saltmere.git
+cd saltmere/game
+python3 -m http.server 8000
+```
+
+Then open [localhost:8000](http://localhost:8000).
+
+## Gallery
+
+<p align="center">
+  <img src="docs/night.jpg" width="49%" alt="A rainy street at night">
+  <img src="docs/village.jpg" width="49%" alt="Shops along a city street">
+  <img src="docs/farm.jpg" width="49%" alt="Hills below the mountains">
+  <img src="docs/dusk.jpg" width="49%" alt="Evening in the city">
+</p>
+
+## Controls
 
 | Key | Does |
 |---|---|
-| WASD, mouse | walk, look |
-| Shift / Ctrl | run / walk slowly |
-| Space | jump, climb; handbrake in a car |
-| E / R | use, enter a car / get out |
-| V, Q | first person, other shoulder |
-| Tab, M, B | bag, map, build |
-| H, P | hide everything on screen, free camera |
-| F | horn |
+| <kbd>WASD</kbd>, <kbd>mouse</kbd> | walk, look |
+| <kbd>Shift</kbd>, <kbd>Ctrl</kbd> | run / walk slowly |
+| <kbd>Space</kbd> | jump, climb; handbrake in a car |
+| <kbd>E</kbd>, <kbd>R</kbd> | use, enter a car / get out |
+| <kbd>V</kbd>, <kbd>Q</kbd> | first person, other shoulder |
+| <kbd>Tab</kbd>, <kbd>M</kbd>, <kbd>B</kbd> | bag, map, build |
+| <kbd>H</kbd>, <kbd>P</kbd> | hide everything on screen, free camera |
+| <kbd>F</kbd> | horn |
+
+**Picture** on the title screen offers Fast, Balanced and Best.
 
 ## What is in it
 
